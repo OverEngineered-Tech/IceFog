@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+		<!-- Declared in the shell, not in the layout head: the SPA fallback page
+		     (404.html) ships no rendered head, so without this the browser falls
+		     back to requesting /favicon.ico and takes a 404 on every load of an
+		     unprerendered URL. -->
+		<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+		<link rel="apple-touch-icon" sizes="180x180" href="/icons/icon-180.png" />
+		<link rel="manifest" href="/app.webmanifest" />
+		<meta name="theme-color" content="#faf9f7" media="(prefers-color-scheme: light)" />
+		<meta name="theme-color" content="#2b2826" media="(prefers-color-scheme: dark)" />
+		<script>
+			// apply the persisted theme before first paint to avoid a flash
+			try {
+				var theme = JSON.parse(localStorage.getItem('theme') || '"system"');
+				if (
+					theme === 'dark' ||
+					(theme === 'system' && matchMedia('(prefers-color-scheme: dark)').matches)
+				) {
+					document.documentElement.classList.add('dark');
+				}
+			} catch (e) {
+				/* ignore */
+			}
+		</script>
+		<link href="/_app/immutable/entry/start.Bn6gzmzl.js" rel="modulepreload">
+		<link href="/_app/immutable/entry/payload.DSmR2FwN.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/DUTjbZNf.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/BdP5LMBR.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/CHelG-Dc.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/YD4oaLUV.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/Bbkvzshl.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/aHyWjh9G.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/I40St5wg.js" rel="modulepreload">
+		<link href="/_app/immutable/entry/app.CFOeLLrF.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/BHxl62zu.js" rel="modulepreload">
+		<link href="/_app/immutable/nodes/0.csATUYYp.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/C7DxsB6x.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/CGsd7H2i.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/C9Hg4rJI.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/Dx5akn-K.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/BFess5vn.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/LdhLfCQO.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/BHsr_yQh.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/D6kDQ0VZ.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/D23IHDEQ.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/jUGT7852.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/oSl6YidS.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/B-E6ig6z.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/DEDyd2Kg.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/DYm4hARZ.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/CNKSjppV.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/BtoaEXIC.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/DnHdgBrG.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/KiK02RVq.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/SHc-Caau.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/B606Rts2.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/PtgqQh6R.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/DeGp3dw5.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/KMM3TrUt.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/Cvp2MRb_.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/BbR5QF3w.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/CPgqK9M4.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/CRYoF5oG.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/9vYFvynG.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/BraDNb1f.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/BScUMgwL.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/CBnxLVug.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/CC5gfd78.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/vQG4FAOu.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/CK_JtaYr.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/LoL-zFoL.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/CUi2Brnd.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/3oVNAfkv.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/BF_NgC9i.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/CrFwdNLf.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/DiiHjopO.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/CHgEbywV.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/CQ8mpLFM.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/DgIrkkZ8.js" rel="modulepreload">
+		
+		<link href="/_app/immutable/assets/0.rOUVR8Bw.css" rel="stylesheet">
+	</head>
+	<body data-sveltekit-preload-data="hover">
+		<div style="display: contents">
+			<script>
+				{
+					__sveltekit_1dv2ky4 = {
+						base: "",
+						version: "b1569fd255bec03bd22e9f77e2126805aa3323f3"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					import("/_app/immutable/entry/start.Bn6gzmzl.js").then(async (kit) => {
+						kit.init(__sveltekit_1dv2ky4);
+						const app = await import("/_app/immutable/entry/app.CFOeLLrF.js");
+						kit.start(app, element);
+					});
+
+					if ('serviceWorker' in navigator) {
+						const script_url = '/service-worker.js';
+						const policy = globalThis?.window?.trustedTypes?.createPolicy(
+							'sveltekit-trusted-url',
+							{ createScriptURL(url) { return url; } }
+						);
+						const sanitised = policy?.createScriptURL(script_url) ?? script_url;
+						addEventListener('load', function () {
+							navigator.serviceWorker.register(sanitised, { type: 'module' });
+						});
+					}
+				}
+			</script>
+		</div>
+	</body>
+</html>

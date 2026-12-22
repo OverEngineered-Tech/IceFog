@@ -1,0 +1,1 @@
+import{i as e}from"./BHxl62zu.js";var t=((t={},n={})=>{let r=n.locale??e();return r===`de`?`Zoom zurücksetzen`:r===`es`?`Restablecer zoom`:r===`fr`?`Réinitialiser le zoom`:r===`it`?`Reimposta zoom`:`Reset zoom`});export{t};

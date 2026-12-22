@@ -1,0 +1,1 @@
+import{i as e}from"./BHxl62zu.js";var t=((t={},n={})=>{let r=n.locale??e();return r===`de`?`Technische Details`:r===`es`?`Detalles técnicos`:r===`fr`?`Détails techniques`:r===`it`?`Dettagli tecnici`:`Technical details`});export{t};

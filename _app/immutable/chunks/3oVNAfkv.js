@@ -1,0 +1,1 @@
+import{i as e}from"./BHxl62zu.js";var t=((t={},n={})=>{let r=n.locale??e();return r===`de`?`Sondierungen`:r===`es`?`Sondeos`:r===`fr`?`Sondages`:r===`it`?`Sondaggi`:`Soundings`});export{t};

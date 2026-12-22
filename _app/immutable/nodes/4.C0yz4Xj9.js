@@ -1,0 +1,61 @@
+import{D as e,Ft as t,G as n,Ht as r,Jt as i,St as a,V as o,Vt as s,Yt as c,at as l,c as u,dt as d,g as f,it as p,ot as m,q as h,st as g}from"../chunks/YD4oaLUV.js";import"../chunks/jUGT7852.js";import{n as _,t as v}from"../chunks/Cd-4Ory_.js";import{n as y}from"../chunks/oSl6YidS.js";import{r as b}from"../chunks/B-E6ig6z.js";var x=h(`<li><a target="_blank" rel="noopener"> </a></li>`),S=h(`<p>Drizz.li ist Teil des Projekts <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a>. Die Seite zeigt
+		Vorhersagen mehrerer Modelle, Modellvergleiche, 14-Tage-Aussichten, Wetterkarten, saisonale
+		Aussichten und historisches Wetter - ohne Konten, Werbung oder Tracker.</p> <h2>So funktioniert es</h2> <p>Alle Wetterdaten stammen aus den Open-Data-Schnittstellen von Open-Meteo, die nationale
+		Wetterdienste bündeln (DWD, NOAA, Météo-France, MeteoSchweiz und weitere). Drizz.li ist eine
+		statische Seite: Die Vorhersagen werden direkt von Ihrem Browser abgerufen und auf Ihrem Gerät
+		dargestellt.</p> <p>Die Seite ist quelloffen. Jede und jeder kann den Code lesen, Fehler melden oder Verbesserungen
+		auf <a href="https://github.com/open-meteo/drizz.li" target="_blank" rel="noopener">GitHub</a> beitragen.</p> <h2>Open-Meteo</h2> <p><a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a> ist eine quelloffene
+		Wetter-API. Sie sammelt die Vorhersagen, die mehr als 15 nationale Wetterdienste als offene Daten
+		veröffentlichen, und stellt sie über eine einzige Schnittstelle bereit: kostenlos für nicht kommerzielle
+		Nutzung und ohne API-Schlüssel. Die Wettermodelle erreichen Auflösungen von einem Kilometer, das historische
+		Archiv reicht bis 1940 zurück.</p> <p>Die Daten stehen unter der Lizenz <a href="https://open-meteo.com/en/licence" target="_blank" rel="noopener">CC BY 4.0</a>, der Quellcode der API liegt auf <a href="https://github.com/open-meteo/open-meteo" target="_blank" rel="noopener">GitHub</a>.
+		Drizz.li nutzt genau diese öffentliche API: Alles, was Sie hier sehen, können Sie auch in eigene
+		Projekte einbauen.</p> <h2>Feedback</h2> <p>Einen Fehler gefunden oder fehlt etwas? Am besten eignet sich GitHub, dort können andere
+		mitlesen und mitdiskutieren:</p> <ul></ul> <p>Die Anschrift für rechtliche Anliegen und Fragen zum Datenschutz steht im <a>Impressum</a>.</p>`,1);function C(t,h){r(h,!1),u(),v(t,{title:`Über Drizz.li`,subtitle:`Eine kleine, quelloffene Wetterseite.`,children:(t,r)=>{var s=S(),u=g(l(s),18);e(u,5,()=>y,e=>e.href,(e,t)=>{var r=x(),i=p(r),s=m(i,!0);c(r),a(e=>{f(i,`href`,d(t).href),o(s,e)},[()=>d(t).label()]),n(e,r)}),c(u);var h=g(u,2),_=g(p(h));i(),c(h),a(e=>f(_,`href`,e),[()=>b(`/legal/imprint`)]),n(t,s)},$$slots:{default:!0}}),s()}var w=h(`<li><a target="_blank" rel="noopener"> </a></li>`),T=h(`<p>Drizz.li is part of the <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a> project. It shows multi-model
+		forecasts, model comparisons, 14-day outlooks, weather maps, seasonal outlooks and historical weather
+		- without accounts, ads or trackers.</p> <h2>How it works</h2> <p>All weather data comes from the open-data APIs of Open-Meteo, which aggregate national weather
+		services (DWD, NOAA, Météo-France, MeteoSwiss and more). Drizz.li is a static site: forecasts
+		are fetched directly by your browser and rendered on your device.</p> <p>The site is open source. Anyone can read the code, report issues or contribute improvements on <a href="https://github.com/open-meteo/drizz.li" target="_blank" rel="noopener">GitHub</a>.</p> <h2>Open-Meteo</h2> <p><a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a> is an open-source weather
+		API. It gathers the forecasts that more than 15 national weather services publish as open data and
+		offers them through a single interface, free for non-commercial use and without an API key. Its weather
+		models reach resolutions of one kilometre, and its historical archive goes back to 1940.</p> <p>The data is licensed under <a href="https://open-meteo.com/en/licence" target="_blank" rel="noopener">CC BY 4.0</a> and the source code of the API is on <a href="https://github.com/open-meteo/open-meteo" target="_blank" rel="noopener">GitHub</a>.
+		Drizz.li uses that same public API: everything you see here, you can also build into your own
+		projects.</p> <h2>Feedback</h2> <p>Found a bug or missing something? GitHub is the best place for it, where others can follow along
+		and join in:</p> <ul></ul> <p>The address for legal and privacy matters is in the <a>imprint</a>.</p>`,1);function E(t,h){r(h,!1),u(),v(t,{title:`About Drizz.li`,subtitle:`A small, open-source weather site.`,children:(t,r)=>{var s=T(),u=g(l(s),18);e(u,5,()=>y,e=>e.href,(e,t)=>{var r=w(),i=p(r),s=m(i,!0);c(r),a(e=>{f(i,`href`,d(t).href),o(s,e)},[()=>d(t).label()]),n(e,r)}),c(u);var h=g(u,2),_=g(p(h));i(),c(h),a(e=>f(_,`href`,e),[()=>b(`/legal/imprint`)]),n(t,s)},$$slots:{default:!0}}),s()}var D=h(`<li><a target="_blank" rel="noopener"> </a></li>`),O=h(`<p>Drizz.li forma parte del proyecto <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a>. Muestra
+		pronósticos de varios modelos, comparaciones entre modelos, previsiones a 14 días, mapas
+		meteorológicos, perspectivas estacionales y datos históricos, sin cuentas, sin anuncios y sin
+		rastreadores.</p> <h2>Cómo funciona</h2> <p>Todos los datos proceden de las API de datos abiertos de Open-Meteo, que agregan los servicios
+		meteorológicos nacionales (DWD, NOAA, Météo-France, MeteoSwiss y más). Drizz.li es un sitio
+		estático: tu navegador descarga los pronósticos directamente y los representa en tu dispositivo.</p> <p>El sitio es de código abierto. Cualquiera puede leer el código, informar de errores o contribuir
+		con mejoras en <a href="https://github.com/open-meteo/drizz.li" target="_blank" rel="noopener">GitHub</a>.</p> <h2>Open-Meteo</h2> <p><a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a> es una API meteorológica
+		de código abierto. Reúne los pronósticos que más de 15 servicios meteorológicos nacionales publican
+		como datos abiertos y los ofrece a través de una única interfaz, gratuita para uso no comercial y
+		sin clave de API. Sus modelos alcanzan resoluciones de un kilómetro y su archivo histórico se remonta
+		a 1940.</p> <p>Los datos se publican con licencia <a href="https://open-meteo.com/en/licence" target="_blank" rel="noopener">CC BY 4.0</a> y el código fuente de la API está en <a href="https://github.com/open-meteo/open-meteo" target="_blank" rel="noopener">GitHub</a>.
+		Drizz.li usa esa misma API pública: todo lo que ves aquí también puedes integrarlo en tus
+		propios proyectos.</p> <h2>Comentarios</h2> <p>¿Has encontrado un error o echas algo en falta? Lo mejor es GitHub, donde otras personas pueden
+		seguirlo y participar:</p> <ul></ul> <p>La dirección para asuntos legales y de privacidad está en el <a>aviso legal</a>.</p>`,1);function k(t,h){r(h,!1),u(),v(t,{title:`Sobre Drizz.li`,subtitle:`Un pequeño sitio meteorológico de código abierto.`,children:(t,r)=>{var s=O(),u=g(l(s),18);e(u,5,()=>y,e=>e.href,(e,t)=>{var r=D(),i=p(r),s=m(i,!0);c(r),a(e=>{f(i,`href`,d(t).href),o(s,e)},[()=>d(t).label()]),n(e,r)}),c(u);var h=g(u,2),_=g(p(h));i(),c(h),a(e=>f(_,`href`,e),[()=>b(`/legal/imprint`)]),n(t,s)},$$slots:{default:!0}}),s()}var A=h(`<li><a target="_blank" rel="noopener"> </a></li>`),j=h(`<p>Drizz.li fait partie du projet <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a>. Il propose des
+		prévisions multi-modèles, des comparaisons de modèles, des tendances à 14 jours, des cartes
+		météo, un aperçu saisonnier et des données historiques, sans compte, sans publicité et sans
+		traceurs.</p> <h2>Comment ça marche</h2> <p>Toutes les données proviennent des API ouvertes d'Open-Meteo, qui agrègent les services
+		météorologiques nationaux (DWD, NOAA, Météo-France, MeteoSwiss et d'autres). Drizz.li est un
+		site statique : les prévisions sont récupérées directement par votre navigateur et affichées sur
+		votre appareil.</p> <p>Le site est open source. Chacun peut lire le code, signaler un problème ou proposer des
+		améliorations sur <a href="https://github.com/open-meteo/drizz.li" target="_blank" rel="noopener">GitHub</a>.</p> <h2>Open-Meteo</h2> <p><a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a> est une API météo open
+		source. Elle rassemble les prévisions que plus de 15 services météorologiques nationaux publient en
+		données ouvertes et les propose via une interface unique, gratuite pour un usage non commercial et
+		sans clé d'API. Ses modèles atteignent une résolution d'un kilomètre et ses archives remontent à 1940.</p> <p>Les données sont sous licence <a href="https://open-meteo.com/en/licence" target="_blank" rel="noopener">CC BY 4.0</a> et le code source de l'API est sur <a href="https://github.com/open-meteo/open-meteo" target="_blank" rel="noopener">GitHub</a>.
+		Drizz.li utilise cette même API publique : tout ce que vous voyez ici, vous pouvez aussi
+		l'intégrer à vos propres projets.</p> <h2>Vos retours</h2> <p>Un bug à signaler ou une idée à proposer ? Le mieux est de passer par GitHub, où d'autres
+		peuvent suivre et participer :</p> <ul></ul> <p>L'adresse pour les questions juridiques et de protection des données figure dans les <a>mentions légales</a>.</p>`,1);function M(t,h){r(h,!1),u(),v(t,{title:`À propos de Drizz.li`,subtitle:`Un petit site météo open source.`,children:(t,r)=>{var s=j(),u=g(l(s),18);e(u,5,()=>y,e=>e.href,(e,t)=>{var r=A(),i=p(r),s=m(i,!0);c(r),a(e=>{f(i,`href`,d(t).href),o(s,e)},[()=>d(t).label()]),n(e,r)}),c(u);var h=g(u,2),_=g(p(h));i(),c(h),a(e=>f(_,`href`,e),[()=>b(`/legal/imprint`)]),n(t,s)},$$slots:{default:!0}}),s()}var N=h(`<li><a target="_blank" rel="noopener"> </a></li>`),P=h(`<p>Drizz.li fa parte del progetto <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a>. Offre previsioni
+		multi-modello, confronti tra modelli, tendenze a 14 giorni, mappe meteo, prospettive stagionali
+		e dati storici, senza account, senza pubblicità e senza tracciatori.</p> <h2>Come funziona</h2> <p>Tutti i dati provengono dalle API aperte di Open-Meteo, che aggregano i servizi meteorologici
+		nazionali (DWD, NOAA, Météo-France, MeteoSwiss e altri). Drizz.li è un sito statico: le
+		previsioni vengono scaricate direttamente dal tuo browser e disegnate sul tuo dispositivo.</p> <p>Il sito è open source. Chiunque può leggere il codice, segnalare problemi o contribuire con
+		miglioramenti su <a href="https://github.com/open-meteo/drizz.li" target="_blank" rel="noopener">GitHub</a>.</p> <h2>Open-Meteo</h2> <p><a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a> è un'API meteo open
+		source. Raccoglie le previsioni che oltre 15 servizi meteorologici nazionali pubblicano come dati
+		aperti e le offre tramite un'unica interfaccia, gratuita per uso non commerciale e senza chiave API.
+		I suoi modelli raggiungono risoluzioni di un chilometro e l'archivio storico risale al 1940.</p> <p>I dati sono rilasciati con licenza <a href="https://open-meteo.com/en/licence" target="_blank" rel="noopener">CC BY 4.0</a> e il codice sorgente dell'API è su <a href="https://github.com/open-meteo/open-meteo" target="_blank" rel="noopener">GitHub</a>.
+		Drizz.li usa la stessa API pubblica: tutto ciò che vedi qui puoi integrarlo anche nei tuoi
+		progetti.</p> <h2>Feedback</h2> <p>Hai trovato un bug o ti manca qualcosa? Il posto migliore è GitHub, dove anche altri possono
+		seguire e partecipare:</p> <ul></ul> <p>L'indirizzo per questioni legali e di privacy si trova nelle <a>note legali</a>.</p>`,1);function F(t,h){r(h,!1),u(),v(t,{title:`Informazioni su Drizz.li`,subtitle:`Un piccolo sito meteo open source.`,children:(t,r)=>{var s=P(),u=g(l(s),18);e(u,5,()=>y,e=>e.href,(e,t)=>{var r=N(),i=p(r),s=m(i,!0);c(r),a(e=>{f(i,`href`,d(t).href),o(s,e)},[()=>d(t).label()]),n(e,r)}),c(u);var h=g(u,2),_=g(p(h));i(),c(h),a(e=>f(_,`href`,e),[()=>b(`/legal/imprint`)]),n(t,s)},$$slots:{default:!0}}),s()}function I(e){{let n=t(()=>({en:E,de:C,es:k,fr:M,it:F}));_(e,{get variants(){return d(n)}})}}export{I as component};

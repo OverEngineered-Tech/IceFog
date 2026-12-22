@@ -1,0 +1,1 @@
+import{i as e}from"./BHxl62zu.js";var t=((t={},n={})=>{let r=n.locale??e();return r===`de`?`Legende anzeigen`:r===`es`?`Mostrar leyenda`:r===`fr`?`Afficher la légende`:r===`it`?`Mostra legenda`:`Show legend`});export{t};

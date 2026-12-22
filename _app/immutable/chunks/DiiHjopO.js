@@ -1,0 +1,1 @@
+import{i as e}from"./BHxl62zu.js";var t=((t={},n={})=>{let r=n.locale??e();return r===`de`?`Niederschlag`:r===`es`?`Precipitación`:r===`fr`?`Précipitations`:r===`it`?`Precipitazioni`:`Precipitation`});export{t};

@@ -1,0 +1,1 @@
+import{i as e}from"./BHxl62zu.js";var t=((t={},n={})=>{let r=n.locale??e();return r===`de`?`Windrichtung`:r===`es`?`Dirección del viento`:r===`fr`?`Direction du vent`:r===`it`?`Direzione del vento`:`Wind direction`}),n=((t={},n={})=>{let r=n.locale??e();return r===`de`?`Wind`:r===`es`?`Viento`:r===`fr`?`Vent`:r===`it`?`Vento`:`Wind`});export{t as n,n as t};

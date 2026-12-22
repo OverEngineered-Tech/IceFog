@@ -1,0 +1,1 @@
+import{Ct as e,s as t}from"./YD4oaLUV.js";import"./CGsd7H2i.js";var n=t(!0),r=t(!1);function i(){n.set(!1)}function a(){n.set(!0)}function o(t){e(()=>{t()&&n.set(!0)})}export{o as a,n as i,i as n,a as r,r as t};

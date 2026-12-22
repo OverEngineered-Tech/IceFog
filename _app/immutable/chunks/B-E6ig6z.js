@@ -1,0 +1,1 @@
+import"./CHelG-Dc.js";import{a as e}from"./I40St5wg.js";import{a as t,o as n,t as r}from"./BHxl62zu.js";function i(...t){return n(e(...t))}function a(e){return r(e)}var o={en:`English`,de:`Deutsch`,es:`Español`,fr:`Français`,it:`Italiano`},s=t;export{a as i,s as n,i as r,o as t};

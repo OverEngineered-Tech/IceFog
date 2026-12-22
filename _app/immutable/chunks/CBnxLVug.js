@@ -1,0 +1,1 @@
+import{i as e}from"./BHxl62zu.js";var t=((t,n={})=>{let r=n.locale??e();return r===`de`?`Ort auf ${t?.city} ändern`:r===`es`?`Cambiar la ubicación a ${t?.city}`:r===`fr`?`Changer de lieu pour ${t?.city}`:r===`it`?`Cambia località in ${t?.city}`:`Change location to ${t?.city}`});export{t};

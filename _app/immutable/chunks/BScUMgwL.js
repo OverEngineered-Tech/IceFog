@@ -1,0 +1,1 @@
+import{i as e}from"./BHxl62zu.js";var t=((t={},n={})=>{let r=n.locale??e();return r===`de`?`Zu „Best match“ wechseln`:r===`es`?`Cambiar a «Best match»`:r===`fr`?`Passer à « Best match »`:r===`it`?`Passa a «Best match»`:`Switch to Best match`});export{t};

@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "note": "The one place IceFog supplies route conditions. Each result: kind (ice, fog or snow), from_utc, to_utc, status (None, Possible or Likely), optional stretch. The page shows Unknown for any hour no result covers.",
+  "results": []
+}
