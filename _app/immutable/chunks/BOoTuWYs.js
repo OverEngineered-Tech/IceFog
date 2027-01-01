@@ -1,0 +1,1 @@
+import{Gt as e}from"./B5pWiFDx.js";e();

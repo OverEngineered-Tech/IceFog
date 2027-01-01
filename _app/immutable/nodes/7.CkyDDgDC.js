@@ -1,0 +1,1 @@
+import{Ht as e,R as t,Ut as n,l as r}from"../chunks/B5pWiFDx.js";import"../chunks/BOoTuWYs.js";import{n as i}from"../chunks/C-Rs1oNW.js";import{o as a}from"../chunks/BHxl62zu.js";function o(o,s){n(s,!1),t(()=>{i(a(`/weather/week/`),{replace:!0})}),r(),e()}export{o as component};
